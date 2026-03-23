@@ -1,0 +1,9 @@
+{
+  "network": "athens3",
+  "zetaRpcUrl": "https://zetachain-athens-evm.blockpi.network/v1/rpc/public",
+  "zetaApiUrl": "https://zetachain-athens.blockpi.network/lcd",
+  "connectedChain": "base-sepolia",
+  "explorerBaseUrl": "https://athens.explorer.zetachain.com",
+  "gatewayAddress": "0x1111111111111111111111111111111111111111",
+  "requestTimeoutMs": 5000
+}
