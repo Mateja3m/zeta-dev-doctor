@@ -28,7 +28,8 @@
     "README.md",
     "LICENSE",
     "SECURITY.md",
-    "CONTRIBUTING.md"
+    "CONTRIBUTING.md",
+    "zeta-doctor.config.example.json"
   ],
   "engines": {
     "node": ">=20"

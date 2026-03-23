@@ -81,7 +81,7 @@ zeta-doctor doctor preflight --json
 
 The CLI looks for `zeta-doctor.config.json` by default.
 
-Start from [`zeta-doctor.config.example.json`](/Users/milanmatejic/Desktop/personal/Projects/zeta-dev-doctor/zeta-doctor.config.example.json).
+Start from `zeta-doctor.config.example.json` in this repo/package and copy it to `zeta-doctor.config.json`.
 
 Example:
 
