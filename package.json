@@ -1,0 +1,79 @@
+{
+  "name": "@idoa/dev-doctor-zeta",
+  "version": "0.1.0",
+  "description": "ZetaChain-focused developer diagnostics and Universal App preflight toolkit",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mateja3m/zeta-dev-doctor.git"
+  },
+  "homepage": "https://github.com/Mateja3m/zeta-dev-doctor#readme",
+  "bugs": {
+    "url": "https://github.com/Mateja3m/zeta-dev-doctor/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "zeta-doctor": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "zetachain",
+    "universal-app",
+    "developer-tools",
+    "diagnostics",
+    "typescript",
+    "cli"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "clean": "rm -rf dist coverage",
+    "dev": "tsx src/cli.ts",
+    "lint": "eslint .",
+    "format": "prettier --check .",
+    "format:write": "prettier --write .",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run clean && npm run build && npm run typecheck && npm run lint"
+  },
+  "dependencies": {
+    "@idoa/dev-doctor-cli-kit": "^0.1.0",
+    "@idoa/dev-doctor-core": "^0.1.0",
+    "@idoa/dev-doctor-reporter": "^0.1.0",
+    "@idoa/dev-doctor-types": "^0.1.0",
+    "@idoa/dev-doctor-utils": "^0.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@types/node": "^22.13.10",
+    "@typescript-eslint/eslint-plugin": "^8.26.0",
+    "@typescript-eslint/parser": "^8.26.0",
+    "eslint": "^9.22.0",
+    "eslint-config-prettier": "^10.1.1",
+    "prettier": "^3.5.3",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.0",
+    "vitest": "^3.0.8"
+  }
+}
